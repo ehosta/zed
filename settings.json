@@ -31,9 +31,9 @@
     "dock": "left",
   },
   "theme": {
-    "mode": "system",
-    "light": "Caelestia",
-    "dark": "Caelestia",
+    "mode": "dark",
+    "light": "Panda Light",
+    "dark": "Panda Nebula",
   },
   "lsp": {
     "vtsls": {
@@ -104,4 +104,6 @@
   },
   "ui_font_size": 15,
   "buffer_font_size": 15,
+  "buffer_font_family": "Iosevka Term",
+  "ui_font_family": "Iosevka Term"
 }
