@@ -45,7 +45,11 @@
   {
     "context": "Terminal",
     "bindings": {
-      "ctrl-enter": null
+      "ctrl-enter": null,
+      "shift-enter": [
+        "terminal::SendText",
+        "\u001b\r"
+      ]
     }
   },
   {
