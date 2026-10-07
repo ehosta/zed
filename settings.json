@@ -48,6 +48,11 @@
             "enabled": "always",
           },
         },
+        "c": {
+          "hard_tabs": true,
+          "tab_size": 4,
+          "format_on_save": "on",
+        },
       },
       "enable_lsp_tasks": true,
     },
@@ -96,6 +101,14 @@
       "tab_size": 4,
       "hard_tabs": true,
     },
+    "Assembly": {
+      "hard_tabs": true,
+      "tab_size": 8,
+      "format_on_save": "off",
+    },
+    "Svelte": {
+      "format_on_save": "off",
+    },
   },
   "buffer_line_height": "standard",
   "terminal": {
@@ -105,8 +118,8 @@
   },
   "ui_font_size": 15,
   "buffer_font_size": 15,
-  "buffer_font_family": "Iosevka Term",
-  "ui_font_family": "Iosevka Term",
+  "buffer_font_family": "Iosevka Term Slab",
+  "ui_font_family": "Iosevka Term Slab",
   "cursor_blink": false,
   "cursor_shape": "block",
   "format_on_save": "on",
