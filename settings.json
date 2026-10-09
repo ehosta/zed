@@ -30,11 +30,7 @@
     "tree_view": true,
     "dock": "left",
   },
-  "theme": {
-    "mode": "dark",
-    "light": "Panda Light",
-    "dark": "Panda Nebula",
-  },
+  "theme": "Caelestia",
   "lsp": {
     "vtsls": {
       "settings": {
