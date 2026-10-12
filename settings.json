@@ -12,9 +12,6 @@
     "trust_all_worktrees": true,
   },
   "icon_theme": "Base Charmed Icons",
-  "project_panel": {
-    "dock": "left",
-  },
   "outline_panel": {
     "dock": "left",
   },
@@ -51,6 +48,11 @@
         },
       },
       "enable_lsp_tasks": true,
+    },
+    "clangd": {
+      "binary": {
+        "arguments": ["--query-driver=/usr/bin/arm-none-eabi-*"],
+      },
     },
   },
   "autosave": {
