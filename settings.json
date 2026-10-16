@@ -11,7 +11,7 @@
   "session": {
     "trust_all_worktrees": true,
   },
-  "icon_theme": "Base Charmed Icons",
+  "icon_theme": "Monospace Icon Theme - Dark",
   "outline_panel": {
     "dock": "left",
   },
@@ -27,7 +27,7 @@
     "tree_view": true,
     "dock": "left",
   },
-  "theme": "Caelestia",
+  "theme": "cutiepro",
   "lsp": {
     "vtsls": {
       "settings": {
@@ -116,9 +116,8 @@
   },
   "ui_font_size": 15,
   "buffer_font_size": 15,
-  "buffer_font_family": "Iosevka Term Slab",
-  "ui_font_family": "Iosevka Term Slab",
-  "cursor_blink": false,
-  "cursor_shape": "block",
+  "buffer_font_family": "CommitMono",
+  "ui_font_family": "CommitMono",
+  "cursor_shape": "underline",
   "format_on_save": "on",
 }
