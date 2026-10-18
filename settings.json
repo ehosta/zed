@@ -43,7 +43,7 @@
         },
         "c": {
           "hard_tabs": true,
-          "tab_size": 4,
+          "tab_size": 2,
           "format_on_save": "on",
         },
       },
@@ -92,7 +92,7 @@
       },
     },
     "C": {
-      "tab_size": 4,
+      "tab_size": 2,
       "hard_tabs": true,
     },
     "C++": {
@@ -114,8 +114,8 @@
       "program": "fish",
     },
   },
-  "ui_font_size": 15,
-  "buffer_font_size": 15,
+  "ui_font_size": 12,
+  "buffer_font_size": 12,
   "buffer_font_family": "CommitMono",
   "ui_font_family": "CommitMono",
   "cursor_shape": "underline",
