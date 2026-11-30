@@ -7,7 +7,9 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "icon_theme": "Monospace Icon Theme - Dark",
+  "cli_default_open_behavior": "existing_window",
+  "theme": "Catppuccin Frappé",
+  "icon_theme": "Catppuccin Frappé",
   "lsp": {
     "vtsls": {
       "settings": {
@@ -94,9 +96,9 @@
       "program": "fish",
     },
   },
-  "ui_font_size": 12,
-  "buffer_font_size": 12,
+  "ui_font_size": 17,
+  "buffer_font_size": 15,
   "buffer_font_family": "CommitMono",
-  "ui_font_family": "CommitMono",
+  "ui_font_family": "Jost",
   "format_on_save": "on",
 }
