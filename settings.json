@@ -96,9 +96,10 @@
       "program": "fish",
     },
   },
-  "ui_font_size": 17,
-  "buffer_font_size": 15,
+  "ui_font_size": 14,
+  "buffer_font_size": 12,
   "buffer_font_family": "CommitMono",
   "ui_font_family": "Jost",
   "format_on_save": "on",
+  "vim_mode": true,
 }
