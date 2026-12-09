@@ -1,0 +1,1409 @@
+{
+  "$schema": "https://zed.dev/schema/icon_themes/v0.3.0.json",
+  "name": "Sumi Icons",
+  "author": "Elouann",
+  "themes": [
+    {
+      "name": "Sumi Icons Dark",
+      "appearance": "dark",
+      "directory_icons": {
+        "collapsed": "./icons/dark/folder-muted.svg",
+        "expanded": "./icons/dark/folder-muted-open.svg"
+      },
+      "named_directory_icons": {
+        "src": {
+          "collapsed": "./icons/dark/folder-ruri.svg",
+          "expanded": "./icons/dark/folder-ruri-open.svg"
+        },
+        "source": {
+          "collapsed": "./icons/dark/folder-ruri.svg",
+          "expanded": "./icons/dark/folder-ruri-open.svg"
+        },
+        "include": {
+          "collapsed": "./icons/dark/folder-gunjou.svg",
+          "expanded": "./icons/dark/folder-gunjou-open.svg"
+        },
+        "inc": {
+          "collapsed": "./icons/dark/folder-gunjou.svg",
+          "expanded": "./icons/dark/folder-gunjou-open.svg"
+        },
+        "lib": {
+          "collapsed": "./icons/dark/folder-fuji.svg",
+          "expanded": "./icons/dark/folder-fuji-open.svg"
+        },
+        "libs": {
+          "collapsed": "./icons/dark/folder-fuji.svg",
+          "expanded": "./icons/dark/folder-fuji-open.svg"
+        },
+        "test": {
+          "collapsed": "./icons/dark/folder-matcha.svg",
+          "expanded": "./icons/dark/folder-matcha-open.svg"
+        },
+        "tests": {
+          "collapsed": "./icons/dark/folder-matcha.svg",
+          "expanded": "./icons/dark/folder-matcha-open.svg"
+        },
+        "__tests__": {
+          "collapsed": "./icons/dark/folder-matcha.svg",
+          "expanded": "./icons/dark/folder-matcha-open.svg"
+        },
+        "spec": {
+          "collapsed": "./icons/dark/folder-matcha.svg",
+          "expanded": "./icons/dark/folder-matcha-open.svg"
+        },
+        "docs": {
+          "collapsed": "./icons/dark/folder-asagi.svg",
+          "expanded": "./icons/dark/folder-asagi-open.svg"
+        },
+        "doc": {
+          "collapsed": "./icons/dark/folder-asagi.svg",
+          "expanded": "./icons/dark/folder-asagi-open.svg"
+        },
+        "assets": {
+          "collapsed": "./icons/dark/folder-kobai.svg",
+          "expanded": "./icons/dark/folder-kobai-open.svg"
+        },
+        "images": {
+          "collapsed": "./icons/dark/folder-kobai.svg",
+          "expanded": "./icons/dark/folder-kobai-open.svg"
+        },
+        "img": {
+          "collapsed": "./icons/dark/folder-kobai.svg",
+          "expanded": "./icons/dark/folder-kobai-open.svg"
+        },
+        "public": {
+          "collapsed": "./icons/dark/folder-asagi.svg",
+          "expanded": "./icons/dark/folder-asagi-open.svg"
+        },
+        "static": {
+          "collapsed": "./icons/dark/folder-asagi.svg",
+          "expanded": "./icons/dark/folder-asagi-open.svg"
+        },
+        "components": {
+          "collapsed": "./icons/dark/folder-shu.svg",
+          "expanded": "./icons/dark/folder-shu-open.svg"
+        },
+        "routes": {
+          "collapsed": "./icons/dark/folder-shu.svg",
+          "expanded": "./icons/dark/folder-shu-open.svg"
+        },
+        "pages": {
+          "collapsed": "./icons/dark/folder-shu.svg",
+          "expanded": "./icons/dark/folder-shu-open.svg"
+        },
+        "scripts": {
+          "collapsed": "./icons/dark/folder-koke.svg",
+          "expanded": "./icons/dark/folder-koke-open.svg"
+        },
+        "bin": {
+          "collapsed": "./icons/dark/folder-tetsu.svg",
+          "expanded": "./icons/dark/folder-tetsu-open.svg"
+        },
+        "tools": {
+          "collapsed": "./icons/dark/folder-susutake.svg",
+          "expanded": "./icons/dark/folder-susutake-open.svg"
+        },
+        "config": {
+          "collapsed": "./icons/dark/folder-fuji.svg",
+          "expanded": "./icons/dark/folder-fuji-open.svg"
+        },
+        ".config": {
+          "collapsed": "./icons/dark/folder-fuji.svg",
+          "expanded": "./icons/dark/folder-fuji-open.svg"
+        },
+        ".git": {
+          "collapsed": "./icons/dark/folder-shu.svg",
+          "expanded": "./icons/dark/folder-shu-open.svg"
+        },
+        ".github": {
+          "collapsed": "./icons/dark/folder-sumi.svg",
+          "expanded": "./icons/dark/folder-sumi-open.svg"
+        },
+        "workflows": {
+          "collapsed": "./icons/dark/folder-fuji.svg",
+          "expanded": "./icons/dark/folder-fuji-open.svg"
+        },
+        ".vscode": {
+          "collapsed": "./icons/dark/folder-tsuyukusa.svg",
+          "expanded": "./icons/dark/folder-tsuyukusa-open.svg"
+        },
+        ".zed": {
+          "collapsed": "./icons/dark/folder-shu.svg",
+          "expanded": "./icons/dark/folder-shu-open.svg"
+        },
+        "node_modules": {
+          "collapsed": "./icons/dark/folder-yamabuki.svg",
+          "expanded": "./icons/dark/folder-yamabuki-open.svg"
+        },
+        "build": {
+          "collapsed": "./icons/dark/folder-nibi.svg",
+          "expanded": "./icons/dark/folder-nibi-open.svg"
+        },
+        "dist": {
+          "collapsed": "./icons/dark/folder-nibi.svg",
+          "expanded": "./icons/dark/folder-nibi-open.svg"
+        },
+        "out": {
+          "collapsed": "./icons/dark/folder-nibi.svg",
+          "expanded": "./icons/dark/folder-nibi-open.svg"
+        },
+        "target": {
+          "collapsed": "./icons/dark/folder-nibi.svg",
+          "expanded": "./icons/dark/folder-nibi-open.svg"
+        },
+        "obj": {
+          "collapsed": "./icons/dark/folder-nibi.svg",
+          "expanded": "./icons/dark/folder-nibi-open.svg"
+        },
+        "k8s": {
+          "collapsed": "./icons/dark/folder-ruri.svg",
+          "expanded": "./icons/dark/folder-ruri-open.svg"
+        },
+        "kubernetes": {
+          "collapsed": "./icons/dark/folder-ruri.svg",
+          "expanded": "./icons/dark/folder-ruri-open.svg"
+        },
+        "helm": {
+          "collapsed": "./icons/dark/folder-ruri.svg",
+          "expanded": "./icons/dark/folder-ruri-open.svg"
+        },
+        "charts": {
+          "collapsed": "./icons/dark/folder-ruri.svg",
+          "expanded": "./icons/dark/folder-ruri-open.svg"
+        },
+        "manifests": {
+          "collapsed": "./icons/dark/folder-ruri.svg",
+          "expanded": "./icons/dark/folder-ruri-open.svg"
+        },
+        "docker": {
+          "collapsed": "./icons/dark/folder-tsuyukusa.svg",
+          "expanded": "./icons/dark/folder-tsuyukusa-open.svg"
+        },
+        ".docker": {
+          "collapsed": "./icons/dark/folder-tsuyukusa.svg",
+          "expanded": "./icons/dark/folder-tsuyukusa-open.svg"
+        },
+        "themes": {
+          "collapsed": "./icons/dark/folder-fuji.svg",
+          "expanded": "./icons/dark/folder-fuji-open.svg"
+        },
+        "extensions": {
+          "collapsed": "./icons/dark/folder-fuji.svg",
+          "expanded": "./icons/dark/folder-fuji-open.svg"
+        },
+        "footprints": {
+          "collapsed": "./icons/dark/folder-tokiwa.svg",
+          "expanded": "./icons/dark/folder-tokiwa-open.svg"
+        },
+        "symbols": {
+          "collapsed": "./icons/dark/folder-tokiwa.svg",
+          "expanded": "./icons/dark/folder-tokiwa-open.svg"
+        },
+        "3dmodels": {
+          "collapsed": "./icons/dark/folder-tokiwa.svg",
+          "expanded": "./icons/dark/folder-tokiwa-open.svg"
+        },
+        "gerbers": {
+          "collapsed": "./icons/dark/folder-tokiwa.svg",
+          "expanded": "./icons/dark/folder-tokiwa-open.svg"
+        },
+        "gerber": {
+          "collapsed": "./icons/dark/folder-tokiwa.svg",
+          "expanded": "./icons/dark/folder-tokiwa-open.svg"
+        },
+        "fab": {
+          "collapsed": "./icons/dark/folder-tokiwa.svg",
+          "expanded": "./icons/dark/folder-tokiwa-open.svg"
+        },
+        "production": {
+          "collapsed": "./icons/dark/folder-tokiwa.svg",
+          "expanded": "./icons/dark/folder-tokiwa-open.svg"
+        },
+        "hardware": {
+          "collapsed": "./icons/dark/folder-tokiwa.svg",
+          "expanded": "./icons/dark/folder-tokiwa-open.svg"
+        },
+        "pcb": {
+          "collapsed": "./icons/dark/folder-tokiwa.svg",
+          "expanded": "./icons/dark/folder-tokiwa-open.svg"
+        },
+        "kicad": {
+          "collapsed": "./icons/dark/folder-tokiwa.svg",
+          "expanded": "./icons/dark/folder-tokiwa-open.svg"
+        },
+        "firmware": {
+          "collapsed": "./icons/dark/folder-tetsu.svg",
+          "expanded": "./icons/dark/folder-tetsu-open.svg"
+        },
+        "drivers": {
+          "collapsed": "./icons/dark/folder-tetsu.svg",
+          "expanded": "./icons/dark/folder-tetsu-open.svg"
+        },
+        "boot": {
+          "collapsed": "./icons/dark/folder-tetsu.svg",
+          "expanded": "./icons/dark/folder-tetsu-open.svg"
+        },
+        "kernel": {
+          "collapsed": "./icons/dark/folder-tetsu.svg",
+          "expanded": "./icons/dark/folder-tetsu-open.svg"
+        }
+      },
+      "file_stems": {
+        "Makefile": "make",
+        "makefile": "make",
+        "GNUmakefile": "make",
+        "CMakeLists.txt": "cmake",
+        "Dockerfile": "docker",
+        "dockerfile": "docker",
+        "Containerfile": "docker",
+        ".dockerignore": "docker",
+        "docker-compose.yml": "docker",
+        "docker-compose.yaml": "docker",
+        "compose.yml": "docker",
+        "compose.yaml": "docker",
+        "kustomization.yaml": "k8s",
+        "kustomization.yml": "k8s",
+        "Chart.yaml": "k8s",
+        "values.yaml": "k8s",
+        "helmfile.yaml": "k8s",
+        "skaffold.yaml": "k8s",
+        ".gitlab-ci.yml": "ci",
+        ".travis.yml": "ci",
+        "Jenkinsfile": "ci",
+        ".woodpecker.yml": "ci",
+        ".gitattributes": "git",
+        ".gitmodules": "git",
+        ".gitkeep": "git",
+        ".gitignore": "gitignore",
+        "tsconfig.json": "tsconfig",
+        "jsconfig.json": "tsconfig",
+        "package.json": "npm",
+        ".npmrc": "npm",
+        "package-lock.json": "lock",
+        "pnpm-lock.yaml": "lock",
+        "yarn.lock": "lock",
+        "bun.lockb": "lock",
+        "Cargo.lock": "lock",
+        ".eslintrc": "lint",
+        ".eslintrc.json": "lint",
+        ".eslintrc.js": "lint",
+        "eslint.config.js": "lint",
+        "eslint.config.mjs": "lint",
+        ".prettierrc": "prettier",
+        ".prettierrc.json": "prettier",
+        ".prettierignore": "prettier",
+        "prettier.config.js": "prettier",
+        ".clang-format": "clang",
+        ".clang-tidy": "clang",
+        ".clangd": "clang",
+        "compile_commands.json": "clang",
+        "compile_flags.txt": "clang",
+        ".editorconfig": "editorconfig",
+        ".env": "env",
+        ".env.local": "env",
+        ".env.example": "env",
+        "README": "readme",
+        "README.md": "readme",
+        "README.txt": "readme",
+        "readme.md": "readme",
+        "LICENSE": "license",
+        "LICENSE.md": "license",
+        "LICENSE.txt": "license",
+        "COPYING": "license",
+        "CHANGELOG": "changelog",
+        "CHANGELOG.md": "changelog",
+        "fp-lib-table": "kicad_lib",
+        "sym-lib-table": "kicad_lib",
+        "fp-info-cache": "kicad_bak",
+        ".bashrc": "shell",
+        ".zshrc": "shell",
+        ".profile": "shell",
+        "config.fish": "fish"
+      },
+      "file_suffixes": {
+        "asm": "asm",
+        "s": "asm",
+        "S": "asm",
+        "nasm": "asm",
+        "inc": "asm",
+        "a51": "asm",
+        "c": "c",
+        "h": "h",
+        "cpp": "cpp",
+        "cc": "cpp",
+        "cxx": "cpp",
+        "c++": "cpp",
+        "ipp": "cpp",
+        "tpp": "cpp",
+        "hpp": "hpp",
+        "hh": "hpp",
+        "hxx": "hpp",
+        "h++": "hpp",
+        "inl": "hpp",
+        "ld": "linker",
+        "lds": "linker",
+        "rs": "rust",
+        "go": "go",
+        "zig": "zig",
+        "zon": "zig",
+        "py": "python",
+        "pyi": "python",
+        "pyw": "python",
+        "ipynb": "python",
+        "java": "java",
+        "lua": "lua",
+        "rb": "ruby",
+        "php": "php",
+        "ts": "typescript",
+        "mts": "typescript",
+        "cts": "typescript",
+        "js": "javascript",
+        "mjs": "javascript",
+        "cjs": "javascript",
+        "tsx": "tsx",
+        "jsx": "jsx",
+        "d.ts": "dts",
+        "d.mts": "dts",
+        "html": "html",
+        "htm": "html",
+        "xhtml": "html",
+        "css": "css",
+        "scss": "scss",
+        "sass": "scss",
+        "svelte": "svelte",
+        "vue": "vue",
+        "sh": "shell",
+        "bash": "shell",
+        "zsh": "shell",
+        "ksh": "shell",
+        "fish": "fish",
+        "sql": "sql",
+        "mk": "make",
+        "mak": "make",
+        "cmake": "cmake",
+        "json": "json",
+        "jsonc": "json",
+        "json5": "json",
+        "yaml": "yaml",
+        "yml": "yaml",
+        "toml": "toml",
+        "xml": "xml",
+        "xsd": "xml",
+        "svg": "xml",
+        "csv": "csv",
+        "tsv": "csv",
+        "env": "env",
+        "ini": "ini",
+        "cfg": "ini",
+        "conf": "ini",
+        "properties": "ini",
+        "lock": "lock",
+        "db": "database",
+        "sqlite": "database",
+        "sqlite3": "database",
+        "md": "markdown",
+        "mdx": "markdown",
+        "markdown": "markdown",
+        "txt": "text",
+        "log": "log",
+        "pdf": "pdf",
+        "zip": "archive",
+        "tar": "archive",
+        "gz": "archive",
+        "tgz": "archive",
+        "xz": "archive",
+        "bz2": "archive",
+        "zst": "archive",
+        "7z": "archive",
+        "rar": "archive",
+        "ttf": "font",
+        "otf": "font",
+        "woff": "font",
+        "woff2": "font",
+        "bin": "binary",
+        "elf": "binary",
+        "hex": "binary",
+        "o": "binary",
+        "a": "binary",
+        "so": "binary",
+        "out": "binary",
+        "exe": "binary",
+        "dll": "binary",
+        "img": "binary",
+        "uf2": "binary",
+        "png": "image",
+        "jpg": "image",
+        "jpeg": "image",
+        "gif": "image",
+        "webp": "image",
+        "bmp": "image",
+        "ico": "image",
+        "avif": "image",
+        "k8s.yaml": "k8s",
+        "k8s.yml": "k8s",
+        "kicad_pro": "kicad",
+        "kicad_prl": "kicad",
+        "kicad_jobset": "kicad",
+        "pro": "kicad",
+        "kicad_sch": "kicad_sch",
+        "sch": "kicad_sch",
+        "kicad_pcb": "kicad_pcb",
+        "kicad_sym": "kicad_sym",
+        "lib": "kicad_sym",
+        "kicad_mod": "kicad_mod",
+        "pretty": "kicad_mod",
+        "kicad_dru": "kicad_dru",
+        "kicad_wks": "kicad_wks",
+        "step": "step",
+        "stp": "step",
+        "wrl": "step",
+        "gbr": "gerber",
+        "gtl": "gerber",
+        "gbl": "gerber",
+        "gto": "gerber",
+        "gbo": "gerber",
+        "gts": "gerber",
+        "gbs": "gerber",
+        "gtp": "gerber",
+        "gbp": "gerber",
+        "gko": "gerber",
+        "gm1": "gerber",
+        "gml": "gerber",
+        "g1": "gerber",
+        "g2": "gerber",
+        "g3": "gerber",
+        "g4": "gerber",
+        "gbrjob": "gerber",
+        "drl": "drill",
+        "xln": "drill",
+        "exc": "drill",
+        "kicad_sch-bak": "kicad_bak",
+        "kicad_pcb-bak": "kicad_bak",
+        "kicad_pro-bak": "kicad_bak",
+        "lck": "kicad_bak"
+      },
+      "file_icons": {
+        "asm": {
+          "path": "./icons/dark/asm.svg"
+        },
+        "c": {
+          "path": "./icons/dark/c.svg"
+        },
+        "h": {
+          "path": "./icons/dark/h.svg"
+        },
+        "cpp": {
+          "path": "./icons/dark/cpp.svg"
+        },
+        "hpp": {
+          "path": "./icons/dark/hpp.svg"
+        },
+        "linker": {
+          "path": "./icons/dark/linker.svg"
+        },
+        "rust": {
+          "path": "./icons/dark/rust.svg"
+        },
+        "zig": {
+          "path": "./icons/dark/zig.svg"
+        },
+        "python": {
+          "path": "./icons/dark/python.svg"
+        },
+        "java": {
+          "path": "./icons/dark/java.svg"
+        },
+        "php": {
+          "path": "./icons/dark/php.svg"
+        },
+        "typescript": {
+          "path": "./icons/dark/typescript.svg"
+        },
+        "javascript": {
+          "path": "./icons/dark/javascript.svg"
+        },
+        "tsx": {
+          "path": "./icons/dark/tsx.svg"
+        },
+        "jsx": {
+          "path": "./icons/dark/jsx.svg"
+        },
+        "dts": {
+          "path": "./icons/dark/dts.svg"
+        },
+        "svelte": {
+          "path": "./icons/dark/svelte.svg"
+        },
+        "vue": {
+          "path": "./icons/dark/vue.svg"
+        },
+        "html": {
+          "path": "./icons/dark/html.svg"
+        },
+        "sql": {
+          "path": "./icons/dark/sql.svg"
+        },
+        "npm": {
+          "path": "./icons/dark/npm.svg"
+        },
+        "pdf": {
+          "path": "./icons/dark/pdf.svg"
+        },
+        "markdown": {
+          "path": "./icons/dark/markdown.svg"
+        },
+        "binary": {
+          "path": "./icons/dark/binary.svg"
+        },
+        "json": {
+          "path": "./icons/dark/json.svg"
+        },
+        "yaml": {
+          "path": "./icons/dark/yaml.svg"
+        },
+        "toml": {
+          "path": "./icons/dark/toml.svg"
+        },
+        "xml": {
+          "path": "./icons/dark/xml.svg"
+        },
+        "font": {
+          "path": "./icons/dark/font.svg"
+        },
+        "shell": {
+          "path": "./icons/dark/shell.svg"
+        },
+        "gitignore": {
+          "path": "./icons/dark/gitignore.svg"
+        },
+        "docker": {
+          "path": "./icons/dark/docker.svg"
+        },
+        "go": {
+          "path": "./icons/dark/go.svg"
+        },
+        "database": {
+          "path": "./icons/dark/database.svg"
+        },
+        "env": {
+          "path": "./icons/dark/env.svg"
+        },
+        "kicad": {
+          "path": "./icons/dark/kicad.svg"
+        },
+        "git": {
+          "path": "./icons/dark/git.svg"
+        },
+        "k8s": {
+          "path": "./icons/dark/k8s.svg"
+        },
+        "lint": {
+          "path": "./icons/dark/lint.svg"
+        },
+        "css": {
+          "path": "./icons/dark/css.svg"
+        },
+        "scss": {
+          "path": "./icons/dark/scss.svg"
+        },
+        "kicad_wks": {
+          "path": "./icons/dark/kicad_wks.svg"
+        },
+        "lua": {
+          "path": "./icons/dark/lua.svg"
+        },
+        "ruby": {
+          "path": "./icons/dark/ruby.svg"
+        },
+        "fish": {
+          "path": "./icons/dark/fish.svg"
+        },
+        "csv": {
+          "path": "./icons/dark/csv.svg"
+        },
+        "make": {
+          "path": "./icons/dark/make.svg"
+        },
+        "cmake": {
+          "path": "./icons/dark/cmake.svg"
+        },
+        "ci": {
+          "path": "./icons/dark/ci.svg"
+        },
+        "lock": {
+          "path": "./icons/dark/lock.svg"
+        },
+        "ini": {
+          "path": "./icons/dark/ini.svg"
+        },
+        "editorconfig": {
+          "path": "./icons/dark/editorconfig.svg"
+        },
+        "tsconfig": {
+          "path": "./icons/dark/tsconfig.svg"
+        },
+        "clang": {
+          "path": "./icons/dark/clang.svg"
+        },
+        "prettier": {
+          "path": "./icons/dark/prettier.svg"
+        },
+        "archive": {
+          "path": "./icons/dark/archive.svg"
+        },
+        "image": {
+          "path": "./icons/dark/image.svg"
+        },
+        "readme": {
+          "path": "./icons/dark/readme.svg"
+        },
+        "license": {
+          "path": "./icons/dark/license.svg"
+        },
+        "changelog": {
+          "path": "./icons/dark/changelog.svg"
+        },
+        "text": {
+          "path": "./icons/dark/text.svg"
+        },
+        "log": {
+          "path": "./icons/dark/log.svg"
+        },
+        "kicad_sch": {
+          "path": "./icons/dark/kicad_sch.svg"
+        },
+        "kicad_pcb": {
+          "path": "./icons/dark/kicad_pcb.svg"
+        },
+        "kicad_sym": {
+          "path": "./icons/dark/kicad_sym.svg"
+        },
+        "kicad_mod": {
+          "path": "./icons/dark/kicad_mod.svg"
+        },
+        "kicad_dru": {
+          "path": "./icons/dark/kicad_dru.svg"
+        },
+        "kicad_lib": {
+          "path": "./icons/dark/kicad_lib.svg"
+        },
+        "gerber": {
+          "path": "./icons/dark/gerber.svg"
+        },
+        "drill": {
+          "path": "./icons/dark/drill.svg"
+        },
+        "step": {
+          "path": "./icons/dark/step.svg"
+        },
+        "kicad_bak": {
+          "path": "./icons/dark/kicad_bak.svg"
+        },
+        "default": {
+          "path": "./icons/dark/default.svg"
+        }
+      }
+    },
+    {
+      "name": "Sumi Icons Light",
+      "appearance": "light",
+      "directory_icons": {
+        "collapsed": "./icons/light/folder-muted.svg",
+        "expanded": "./icons/light/folder-muted-open.svg"
+      },
+      "named_directory_icons": {
+        "src": {
+          "collapsed": "./icons/light/folder-ruri.svg",
+          "expanded": "./icons/light/folder-ruri-open.svg"
+        },
+        "source": {
+          "collapsed": "./icons/light/folder-ruri.svg",
+          "expanded": "./icons/light/folder-ruri-open.svg"
+        },
+        "include": {
+          "collapsed": "./icons/light/folder-gunjou.svg",
+          "expanded": "./icons/light/folder-gunjou-open.svg"
+        },
+        "inc": {
+          "collapsed": "./icons/light/folder-gunjou.svg",
+          "expanded": "./icons/light/folder-gunjou-open.svg"
+        },
+        "lib": {
+          "collapsed": "./icons/light/folder-fuji.svg",
+          "expanded": "./icons/light/folder-fuji-open.svg"
+        },
+        "libs": {
+          "collapsed": "./icons/light/folder-fuji.svg",
+          "expanded": "./icons/light/folder-fuji-open.svg"
+        },
+        "test": {
+          "collapsed": "./icons/light/folder-matcha.svg",
+          "expanded": "./icons/light/folder-matcha-open.svg"
+        },
+        "tests": {
+          "collapsed": "./icons/light/folder-matcha.svg",
+          "expanded": "./icons/light/folder-matcha-open.svg"
+        },
+        "__tests__": {
+          "collapsed": "./icons/light/folder-matcha.svg",
+          "expanded": "./icons/light/folder-matcha-open.svg"
+        },
+        "spec": {
+          "collapsed": "./icons/light/folder-matcha.svg",
+          "expanded": "./icons/light/folder-matcha-open.svg"
+        },
+        "docs": {
+          "collapsed": "./icons/light/folder-asagi.svg",
+          "expanded": "./icons/light/folder-asagi-open.svg"
+        },
+        "doc": {
+          "collapsed": "./icons/light/folder-asagi.svg",
+          "expanded": "./icons/light/folder-asagi-open.svg"
+        },
+        "assets": {
+          "collapsed": "./icons/light/folder-kobai.svg",
+          "expanded": "./icons/light/folder-kobai-open.svg"
+        },
+        "images": {
+          "collapsed": "./icons/light/folder-kobai.svg",
+          "expanded": "./icons/light/folder-kobai-open.svg"
+        },
+        "img": {
+          "collapsed": "./icons/light/folder-kobai.svg",
+          "expanded": "./icons/light/folder-kobai-open.svg"
+        },
+        "public": {
+          "collapsed": "./icons/light/folder-asagi.svg",
+          "expanded": "./icons/light/folder-asagi-open.svg"
+        },
+        "static": {
+          "collapsed": "./icons/light/folder-asagi.svg",
+          "expanded": "./icons/light/folder-asagi-open.svg"
+        },
+        "components": {
+          "collapsed": "./icons/light/folder-shu.svg",
+          "expanded": "./icons/light/folder-shu-open.svg"
+        },
+        "routes": {
+          "collapsed": "./icons/light/folder-shu.svg",
+          "expanded": "./icons/light/folder-shu-open.svg"
+        },
+        "pages": {
+          "collapsed": "./icons/light/folder-shu.svg",
+          "expanded": "./icons/light/folder-shu-open.svg"
+        },
+        "scripts": {
+          "collapsed": "./icons/light/folder-koke.svg",
+          "expanded": "./icons/light/folder-koke-open.svg"
+        },
+        "bin": {
+          "collapsed": "./icons/light/folder-tetsu.svg",
+          "expanded": "./icons/light/folder-tetsu-open.svg"
+        },
+        "tools": {
+          "collapsed": "./icons/light/folder-susutake.svg",
+          "expanded": "./icons/light/folder-susutake-open.svg"
+        },
+        "config": {
+          "collapsed": "./icons/light/folder-fuji.svg",
+          "expanded": "./icons/light/folder-fuji-open.svg"
+        },
+        ".config": {
+          "collapsed": "./icons/light/folder-fuji.svg",
+          "expanded": "./icons/light/folder-fuji-open.svg"
+        },
+        ".git": {
+          "collapsed": "./icons/light/folder-shu.svg",
+          "expanded": "./icons/light/folder-shu-open.svg"
+        },
+        ".github": {
+          "collapsed": "./icons/light/folder-sumi.svg",
+          "expanded": "./icons/light/folder-sumi-open.svg"
+        },
+        "workflows": {
+          "collapsed": "./icons/light/folder-fuji.svg",
+          "expanded": "./icons/light/folder-fuji-open.svg"
+        },
+        ".vscode": {
+          "collapsed": "./icons/light/folder-tsuyukusa.svg",
+          "expanded": "./icons/light/folder-tsuyukusa-open.svg"
+        },
+        ".zed": {
+          "collapsed": "./icons/light/folder-shu.svg",
+          "expanded": "./icons/light/folder-shu-open.svg"
+        },
+        "node_modules": {
+          "collapsed": "./icons/light/folder-yamabuki.svg",
+          "expanded": "./icons/light/folder-yamabuki-open.svg"
+        },
+        "build": {
+          "collapsed": "./icons/light/folder-nibi.svg",
+          "expanded": "./icons/light/folder-nibi-open.svg"
+        },
+        "dist": {
+          "collapsed": "./icons/light/folder-nibi.svg",
+          "expanded": "./icons/light/folder-nibi-open.svg"
+        },
+        "out": {
+          "collapsed": "./icons/light/folder-nibi.svg",
+          "expanded": "./icons/light/folder-nibi-open.svg"
+        },
+        "target": {
+          "collapsed": "./icons/light/folder-nibi.svg",
+          "expanded": "./icons/light/folder-nibi-open.svg"
+        },
+        "obj": {
+          "collapsed": "./icons/light/folder-nibi.svg",
+          "expanded": "./icons/light/folder-nibi-open.svg"
+        },
+        "k8s": {
+          "collapsed": "./icons/light/folder-ruri.svg",
+          "expanded": "./icons/light/folder-ruri-open.svg"
+        },
+        "kubernetes": {
+          "collapsed": "./icons/light/folder-ruri.svg",
+          "expanded": "./icons/light/folder-ruri-open.svg"
+        },
+        "helm": {
+          "collapsed": "./icons/light/folder-ruri.svg",
+          "expanded": "./icons/light/folder-ruri-open.svg"
+        },
+        "charts": {
+          "collapsed": "./icons/light/folder-ruri.svg",
+          "expanded": "./icons/light/folder-ruri-open.svg"
+        },
+        "manifests": {
+          "collapsed": "./icons/light/folder-ruri.svg",
+          "expanded": "./icons/light/folder-ruri-open.svg"
+        },
+        "docker": {
+          "collapsed": "./icons/light/folder-tsuyukusa.svg",
+          "expanded": "./icons/light/folder-tsuyukusa-open.svg"
+        },
+        ".docker": {
+          "collapsed": "./icons/light/folder-tsuyukusa.svg",
+          "expanded": "./icons/light/folder-tsuyukusa-open.svg"
+        },
+        "themes": {
+          "collapsed": "./icons/light/folder-fuji.svg",
+          "expanded": "./icons/light/folder-fuji-open.svg"
+        },
+        "extensions": {
+          "collapsed": "./icons/light/folder-fuji.svg",
+          "expanded": "./icons/light/folder-fuji-open.svg"
+        },
+        "footprints": {
+          "collapsed": "./icons/light/folder-tokiwa.svg",
+          "expanded": "./icons/light/folder-tokiwa-open.svg"
+        },
+        "symbols": {
+          "collapsed": "./icons/light/folder-tokiwa.svg",
+          "expanded": "./icons/light/folder-tokiwa-open.svg"
+        },
+        "3dmodels": {
+          "collapsed": "./icons/light/folder-tokiwa.svg",
+          "expanded": "./icons/light/folder-tokiwa-open.svg"
+        },
+        "gerbers": {
+          "collapsed": "./icons/light/folder-tokiwa.svg",
+          "expanded": "./icons/light/folder-tokiwa-open.svg"
+        },
+        "gerber": {
+          "collapsed": "./icons/light/folder-tokiwa.svg",
+          "expanded": "./icons/light/folder-tokiwa-open.svg"
+        },
+        "fab": {
+          "collapsed": "./icons/light/folder-tokiwa.svg",
+          "expanded": "./icons/light/folder-tokiwa-open.svg"
+        },
+        "production": {
+          "collapsed": "./icons/light/folder-tokiwa.svg",
+          "expanded": "./icons/light/folder-tokiwa-open.svg"
+        },
+        "hardware": {
+          "collapsed": "./icons/light/folder-tokiwa.svg",
+          "expanded": "./icons/light/folder-tokiwa-open.svg"
+        },
+        "pcb": {
+          "collapsed": "./icons/light/folder-tokiwa.svg",
+          "expanded": "./icons/light/folder-tokiwa-open.svg"
+        },
+        "kicad": {
+          "collapsed": "./icons/light/folder-tokiwa.svg",
+          "expanded": "./icons/light/folder-tokiwa-open.svg"
+        },
+        "firmware": {
+          "collapsed": "./icons/light/folder-tetsu.svg",
+          "expanded": "./icons/light/folder-tetsu-open.svg"
+        },
+        "drivers": {
+          "collapsed": "./icons/light/folder-tetsu.svg",
+          "expanded": "./icons/light/folder-tetsu-open.svg"
+        },
+        "boot": {
+          "collapsed": "./icons/light/folder-tetsu.svg",
+          "expanded": "./icons/light/folder-tetsu-open.svg"
+        },
+        "kernel": {
+          "collapsed": "./icons/light/folder-tetsu.svg",
+          "expanded": "./icons/light/folder-tetsu-open.svg"
+        }
+      },
+      "file_stems": {
+        "Makefile": "make",
+        "makefile": "make",
+        "GNUmakefile": "make",
+        "CMakeLists.txt": "cmake",
+        "Dockerfile": "docker",
+        "dockerfile": "docker",
+        "Containerfile": "docker",
+        ".dockerignore": "docker",
+        "docker-compose.yml": "docker",
+        "docker-compose.yaml": "docker",
+        "compose.yml": "docker",
+        "compose.yaml": "docker",
+        "kustomization.yaml": "k8s",
+        "kustomization.yml": "k8s",
+        "Chart.yaml": "k8s",
+        "values.yaml": "k8s",
+        "helmfile.yaml": "k8s",
+        "skaffold.yaml": "k8s",
+        ".gitlab-ci.yml": "ci",
+        ".travis.yml": "ci",
+        "Jenkinsfile": "ci",
+        ".woodpecker.yml": "ci",
+        ".gitattributes": "git",
+        ".gitmodules": "git",
+        ".gitkeep": "git",
+        ".gitignore": "gitignore",
+        "tsconfig.json": "tsconfig",
+        "jsconfig.json": "tsconfig",
+        "package.json": "npm",
+        ".npmrc": "npm",
+        "package-lock.json": "lock",
+        "pnpm-lock.yaml": "lock",
+        "yarn.lock": "lock",
+        "bun.lockb": "lock",
+        "Cargo.lock": "lock",
+        ".eslintrc": "lint",
+        ".eslintrc.json": "lint",
+        ".eslintrc.js": "lint",
+        "eslint.config.js": "lint",
+        "eslint.config.mjs": "lint",
+        ".prettierrc": "prettier",
+        ".prettierrc.json": "prettier",
+        ".prettierignore": "prettier",
+        "prettier.config.js": "prettier",
+        ".clang-format": "clang",
+        ".clang-tidy": "clang",
+        ".clangd": "clang",
+        "compile_commands.json": "clang",
+        "compile_flags.txt": "clang",
+        ".editorconfig": "editorconfig",
+        ".env": "env",
+        ".env.local": "env",
+        ".env.example": "env",
+        "README": "readme",
+        "README.md": "readme",
+        "README.txt": "readme",
+        "readme.md": "readme",
+        "LICENSE": "license",
+        "LICENSE.md": "license",
+        "LICENSE.txt": "license",
+        "COPYING": "license",
+        "CHANGELOG": "changelog",
+        "CHANGELOG.md": "changelog",
+        "fp-lib-table": "kicad_lib",
+        "sym-lib-table": "kicad_lib",
+        "fp-info-cache": "kicad_bak",
+        ".bashrc": "shell",
+        ".zshrc": "shell",
+        ".profile": "shell",
+        "config.fish": "fish"
+      },
+      "file_suffixes": {
+        "asm": "asm",
+        "s": "asm",
+        "S": "asm",
+        "nasm": "asm",
+        "inc": "asm",
+        "a51": "asm",
+        "c": "c",
+        "h": "h",
+        "cpp": "cpp",
+        "cc": "cpp",
+        "cxx": "cpp",
+        "c++": "cpp",
+        "ipp": "cpp",
+        "tpp": "cpp",
+        "hpp": "hpp",
+        "hh": "hpp",
+        "hxx": "hpp",
+        "h++": "hpp",
+        "inl": "hpp",
+        "ld": "linker",
+        "lds": "linker",
+        "rs": "rust",
+        "go": "go",
+        "zig": "zig",
+        "zon": "zig",
+        "py": "python",
+        "pyi": "python",
+        "pyw": "python",
+        "ipynb": "python",
+        "java": "java",
+        "lua": "lua",
+        "rb": "ruby",
+        "php": "php",
+        "ts": "typescript",
+        "mts": "typescript",
+        "cts": "typescript",
+        "js": "javascript",
+        "mjs": "javascript",
+        "cjs": "javascript",
+        "tsx": "tsx",
+        "jsx": "jsx",
+        "d.ts": "dts",
+        "d.mts": "dts",
+        "html": "html",
+        "htm": "html",
+        "xhtml": "html",
+        "css": "css",
+        "scss": "scss",
+        "sass": "scss",
+        "svelte": "svelte",
+        "vue": "vue",
+        "sh": "shell",
+        "bash": "shell",
+        "zsh": "shell",
+        "ksh": "shell",
+        "fish": "fish",
+        "sql": "sql",
+        "mk": "make",
+        "mak": "make",
+        "cmake": "cmake",
+        "json": "json",
+        "jsonc": "json",
+        "json5": "json",
+        "yaml": "yaml",
+        "yml": "yaml",
+        "toml": "toml",
+        "xml": "xml",
+        "xsd": "xml",
+        "svg": "xml",
+        "csv": "csv",
+        "tsv": "csv",
+        "env": "env",
+        "ini": "ini",
+        "cfg": "ini",
+        "conf": "ini",
+        "properties": "ini",
+        "lock": "lock",
+        "db": "database",
+        "sqlite": "database",
+        "sqlite3": "database",
+        "md": "markdown",
+        "mdx": "markdown",
+        "markdown": "markdown",
+        "txt": "text",
+        "log": "log",
+        "pdf": "pdf",
+        "zip": "archive",
+        "tar": "archive",
+        "gz": "archive",
+        "tgz": "archive",
+        "xz": "archive",
+        "bz2": "archive",
+        "zst": "archive",
+        "7z": "archive",
+        "rar": "archive",
+        "ttf": "font",
+        "otf": "font",
+        "woff": "font",
+        "woff2": "font",
+        "bin": "binary",
+        "elf": "binary",
+        "hex": "binary",
+        "o": "binary",
+        "a": "binary",
+        "so": "binary",
+        "out": "binary",
+        "exe": "binary",
+        "dll": "binary",
+        "img": "binary",
+        "uf2": "binary",
+        "png": "image",
+        "jpg": "image",
+        "jpeg": "image",
+        "gif": "image",
+        "webp": "image",
+        "bmp": "image",
+        "ico": "image",
+        "avif": "image",
+        "k8s.yaml": "k8s",
+        "k8s.yml": "k8s",
+        "kicad_pro": "kicad",
+        "kicad_prl": "kicad",
+        "kicad_jobset": "kicad",
+        "pro": "kicad",
+        "kicad_sch": "kicad_sch",
+        "sch": "kicad_sch",
+        "kicad_pcb": "kicad_pcb",
+        "kicad_sym": "kicad_sym",
+        "lib": "kicad_sym",
+        "kicad_mod": "kicad_mod",
+        "pretty": "kicad_mod",
+        "kicad_dru": "kicad_dru",
+        "kicad_wks": "kicad_wks",
+        "step": "step",
+        "stp": "step",
+        "wrl": "step",
+        "gbr": "gerber",
+        "gtl": "gerber",
+        "gbl": "gerber",
+        "gto": "gerber",
+        "gbo": "gerber",
+        "gts": "gerber",
+        "gbs": "gerber",
+        "gtp": "gerber",
+        "gbp": "gerber",
+        "gko": "gerber",
+        "gm1": "gerber",
+        "gml": "gerber",
+        "g1": "gerber",
+        "g2": "gerber",
+        "g3": "gerber",
+        "g4": "gerber",
+        "gbrjob": "gerber",
+        "drl": "drill",
+        "xln": "drill",
+        "exc": "drill",
+        "kicad_sch-bak": "kicad_bak",
+        "kicad_pcb-bak": "kicad_bak",
+        "kicad_pro-bak": "kicad_bak",
+        "lck": "kicad_bak"
+      },
+      "file_icons": {
+        "asm": {
+          "path": "./icons/light/asm.svg"
+        },
+        "c": {
+          "path": "./icons/light/c.svg"
+        },
+        "h": {
+          "path": "./icons/light/h.svg"
+        },
+        "cpp": {
+          "path": "./icons/light/cpp.svg"
+        },
+        "hpp": {
+          "path": "./icons/light/hpp.svg"
+        },
+        "linker": {
+          "path": "./icons/light/linker.svg"
+        },
+        "rust": {
+          "path": "./icons/light/rust.svg"
+        },
+        "zig": {
+          "path": "./icons/light/zig.svg"
+        },
+        "python": {
+          "path": "./icons/light/python.svg"
+        },
+        "java": {
+          "path": "./icons/light/java.svg"
+        },
+        "php": {
+          "path": "./icons/light/php.svg"
+        },
+        "typescript": {
+          "path": "./icons/light/typescript.svg"
+        },
+        "javascript": {
+          "path": "./icons/light/javascript.svg"
+        },
+        "tsx": {
+          "path": "./icons/light/tsx.svg"
+        },
+        "jsx": {
+          "path": "./icons/light/jsx.svg"
+        },
+        "dts": {
+          "path": "./icons/light/dts.svg"
+        },
+        "svelte": {
+          "path": "./icons/light/svelte.svg"
+        },
+        "vue": {
+          "path": "./icons/light/vue.svg"
+        },
+        "html": {
+          "path": "./icons/light/html.svg"
+        },
+        "sql": {
+          "path": "./icons/light/sql.svg"
+        },
+        "npm": {
+          "path": "./icons/light/npm.svg"
+        },
+        "pdf": {
+          "path": "./icons/light/pdf.svg"
+        },
+        "markdown": {
+          "path": "./icons/light/markdown.svg"
+        },
+        "binary": {
+          "path": "./icons/light/binary.svg"
+        },
+        "json": {
+          "path": "./icons/light/json.svg"
+        },
+        "yaml": {
+          "path": "./icons/light/yaml.svg"
+        },
+        "toml": {
+          "path": "./icons/light/toml.svg"
+        },
+        "xml": {
+          "path": "./icons/light/xml.svg"
+        },
+        "font": {
+          "path": "./icons/light/font.svg"
+        },
+        "shell": {
+          "path": "./icons/light/shell.svg"
+        },
+        "gitignore": {
+          "path": "./icons/light/gitignore.svg"
+        },
+        "docker": {
+          "path": "./icons/light/docker.svg"
+        },
+        "go": {
+          "path": "./icons/light/go.svg"
+        },
+        "database": {
+          "path": "./icons/light/database.svg"
+        },
+        "env": {
+          "path": "./icons/light/env.svg"
+        },
+        "kicad": {
+          "path": "./icons/light/kicad.svg"
+        },
+        "git": {
+          "path": "./icons/light/git.svg"
+        },
+        "k8s": {
+          "path": "./icons/light/k8s.svg"
+        },
+        "lint": {
+          "path": "./icons/light/lint.svg"
+        },
+        "css": {
+          "path": "./icons/light/css.svg"
+        },
+        "scss": {
+          "path": "./icons/light/scss.svg"
+        },
+        "kicad_wks": {
+          "path": "./icons/light/kicad_wks.svg"
+        },
+        "lua": {
+          "path": "./icons/light/lua.svg"
+        },
+        "ruby": {
+          "path": "./icons/light/ruby.svg"
+        },
+        "fish": {
+          "path": "./icons/light/fish.svg"
+        },
+        "csv": {
+          "path": "./icons/light/csv.svg"
+        },
+        "make": {
+          "path": "./icons/light/make.svg"
+        },
+        "cmake": {
+          "path": "./icons/light/cmake.svg"
+        },
+        "ci": {
+          "path": "./icons/light/ci.svg"
+        },
+        "lock": {
+          "path": "./icons/light/lock.svg"
+        },
+        "ini": {
+          "path": "./icons/light/ini.svg"
+        },
+        "editorconfig": {
+          "path": "./icons/light/editorconfig.svg"
+        },
+        "tsconfig": {
+          "path": "./icons/light/tsconfig.svg"
+        },
+        "clang": {
+          "path": "./icons/light/clang.svg"
+        },
+        "prettier": {
+          "path": "./icons/light/prettier.svg"
+        },
+        "archive": {
+          "path": "./icons/light/archive.svg"
+        },
+        "image": {
+          "path": "./icons/light/image.svg"
+        },
+        "readme": {
+          "path": "./icons/light/readme.svg"
+        },
+        "license": {
+          "path": "./icons/light/license.svg"
+        },
+        "changelog": {
+          "path": "./icons/light/changelog.svg"
+        },
+        "text": {
+          "path": "./icons/light/text.svg"
+        },
+        "log": {
+          "path": "./icons/light/log.svg"
+        },
+        "kicad_sch": {
+          "path": "./icons/light/kicad_sch.svg"
+        },
+        "kicad_pcb": {
+          "path": "./icons/light/kicad_pcb.svg"
+        },
+        "kicad_sym": {
+          "path": "./icons/light/kicad_sym.svg"
+        },
+        "kicad_mod": {
+          "path": "./icons/light/kicad_mod.svg"
+        },
+        "kicad_dru": {
+          "path": "./icons/light/kicad_dru.svg"
+        },
+        "kicad_lib": {
+          "path": "./icons/light/kicad_lib.svg"
+        },
+        "gerber": {
+          "path": "./icons/light/gerber.svg"
+        },
+        "drill": {
+          "path": "./icons/light/drill.svg"
+        },
+        "step": {
+          "path": "./icons/light/step.svg"
+        },
+        "kicad_bak": {
+          "path": "./icons/light/kicad_bak.svg"
+        },
+        "default": {
+          "path": "./icons/light/default.svg"
+        }
+      }
+    }
+  ]
+}

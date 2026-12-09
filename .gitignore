@@ -1,0 +1,4 @@
+# Local Zed state, not configuration
+prompts/
+conversations/
+*.bak

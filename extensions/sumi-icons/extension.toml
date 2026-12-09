@@ -1,0 +1,7 @@
+id = "sumi-icons"
+name = "Sumi Icons"
+version = "0.4.0"
+schema_version = 1
+authors = ["Elouann"]
+description = "Japanese seal (hanko) file icons matching the Sumi theme."
+repository = "https://github.com/ehosta/zed"
